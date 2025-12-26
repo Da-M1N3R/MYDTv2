@@ -1,0 +1,2735 @@
+[
+  {
+    "name": "Imu",
+    "shortname": "Imu",
+    "region": "World Noble",
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/29/Imu_Portrait.png/"
+  },
+  {
+    "name": "Rocks D. Xebec",
+    "shortname": "Rocks",
+    "region": "Rocks Pirate",
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/65/Rocks_D._Xebec_Portrait.png/"
+  },
+  {
+    "name": "Gol D. Roger",
+    "shortname": "Roger",
+    "region": "Roger Pirate",
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6c/Gol_D._Roger_Portrait.png/"
+  },
+  {
+    "name": "Monkey D. Garp",
+    "shortname": "Garp",
+    "region": "Marines",
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e6/Monkey_D._Garp_Portrait.png/"
+  },
+  {
+    "name": "St. Figarland Garling",
+    "shortname": "Garling",
+    "region": "World Noble",
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/be/Figarland_Garling_Portrait.png/"
+  },
+  {
+    "name": "St. Jaygarcia Saturn",
+    "shortname": "Saturn",
+    "region": "World Noble",
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/49/Jaygarcia_Saturn_Portrait.png/"
+  },
+  {
+    "name": "St. Topman Warcury",
+    "shortname": "Warcury",
+    "region": "World Noble",
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/54/Topman_Warcury_Portrait.png/"
+  },
+  {
+    "name": "St. Marcus Mars",
+    "shortname": "Mars",
+    "region": "World Noble",
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f5/Marcus_Mars_Portrait.png/"
+  },
+  {
+    "name": "St. Ethanbaron V. Nusjuro",
+    "shortname": "Nusjuro",
+    "region": "World Noble",
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6c/Ethanbaron_V._Nusjuro_Portrait.png/"
+  },
+  {
+    "name": "St. Shepherd Ju Peter",
+    "shortname": "Ju Peter",
+    "region": "World Noble",
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/77/Shepherd_Ju_Peter_Portrait.png/"
+  },
+  {
+    "name": "St. Figarland Shanks",
+    "shortname": "Red Hair",
+
+    "imageUrl": "https://i.pinimg.com/1200x/1a/a5/52/1aa55206bc7f98e65f842c7f473d6546.jpg"
+  },
+  {
+    "name": "Dracule Mihawk",
+    "shortname": "Hawk Eyes",
+
+    "imageUrl": "https://i.pinimg.com/1200x/d7/af/9a/d7af9adcc72758fd66e1039ba2744872.jpg"
+  },
+  {
+    "name": "Monkey D. Dragon",
+    "shortname": "Revolutionary Dragon",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/41/Monkey_D._Dragon_Portrait.png/"
+  },
+  {
+    "name": "Sabo",
+    "shortname": "Flame Emperor",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2e/Sabo_Portrait.png/"
+  },
+  {
+    "name": "Marshall D. Teach",
+    "shortname": "Blackbeard",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e2/Marshall_D._Teach_Portrait.png/"
+  },
+  {
+    "name": "Sakazuki",
+    "shortname": "Akainu",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4a/Sakazuki_Portrait.png/"
+  },
+
+  {
+    "name": "Emporio Ivankov",
+    "shortname": "Okama King",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fc/Emporio_Ivankov_Portrait.png/"
+  },
+  {
+    "name": "Karasu",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4a/Karasu_Portrait.png/"
+  },
+  {
+    "name": "Belo Betty",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/98/Belo_Betty_Portrait.png/"
+  },
+  {
+    "name": "Morley",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f1/Morley_Portrait.png/"
+  },
+  {
+    "name": "Lindbergh",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d9/Lindbergh_Portrait.png/"
+  },
+  {
+    "name": "Ginny",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/93/Ginny_Portrait.png/"
+  },
+  {
+    "name": "Inazuma",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d3/Inazuma_Portrait.png/"
+  },
+  {
+    "name": "Jiron",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/82/Jiron_Portrait.png/"
+  },
+  {
+    "name": "Ahiru",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4c/Ahiru_Portrait.png/"
+  },
+  {
+    "name": "Ushiano",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4c/Ushiano_Portrait.png/"
+  },
+  {
+    "name": "Gambo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c8/Gambo_Portrait.png/"
+  },
+  {
+    "name": "Koala",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1a/Koala_Portrait.png/"
+  },
+  {
+    "name": "Hack",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d3/Hack_Portrait.png/"
+  },
+  {
+    "name": "Terry Gilteo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b1/Terry_Gilteo_Portrait.png/"
+  },
+  {
+    "name": "Bunny Joe",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/41/Bunny_Joe_Portrait.png/"
+  },
+
+  {
+    "name": "Monkey D. Luffy",
+    "shortname": "Straw Hat",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a9/Monkey_D._Luffy_Portrait.png/"
+  },
+  {
+    "name": "Roronoa Zoro",
+    "shortname": "Pirate Hunter",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5d/Roronoa_Zoro_Portrait.png/"
+  },
+  {
+    "name": "Nami",
+    "shortname": "Cat Burglar",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/26/Nami_Portrait.png/"
+  },
+  {
+    "name": "Usopp",
+    "shortname": "God Usopp",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/97/Usopp_Portrait.png/"
+  },
+  {
+    "name": "Vinsmoke Sanji",
+    "shortname": "Black Leg",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/0c/Sanji_Portrait.png/"
+  },
+  {
+    "name": "Tony Tony Chopper",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/84/Tony_Tony_Chopper_Portrait.png/"
+  },
+  {
+    "name": "Nico Robin",
+    "shortname": "Demon Child /Light of the Revolution",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/90/Nico_Robin_Post_Timeskip_Portrait.png/"
+  },
+  {
+    "name": "Franky",
+    "shortname": "Iron Man",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a8/Franky_Portrait.png/"
+  },
+  {
+    "name": "Brook",
+    "shortname": "Soul King /Humming Swordsmen",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/37/Brook_Portrait.png/"
+  },
+  {
+    "name": "Jinbe",
+    "shortname": "Knight of the Sea",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f7/Jinbe_Portrait.png/"
+  },
+
+  {
+    "name": "Jesus Burgess",
+    "shortname": "The Bagman /Champion",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4b/Jesus_Burgess_Portrait.png/"
+  },
+  {
+    "name": "Shiryu",
+    "shortname": "The Rain",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/8b/Shiryu_Portrait.png/"
+  },
+  {
+    "name": "Van Augur",
+    "shortname": "The Supersonic",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/07/Van_Augur_Portrait.png/"
+  },
+  {
+    "name": "Avalo Pizarro",
+    "shortname": "The Corrupt King",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3c/Avalo_Pizarro_Portrait.png/"
+  },
+  {
+    "name": "Laffitte",
+    "shortname": "Demon Sheriff",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/44/Laffitte_Portrait.png/"
+  },
+  {
+    "name": "Catarina Devon",
+    "shortname": "Crescent Moon Hunter",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a0/Catarina_Devon_Portrait.png/"
+  },
+  {
+    "name": "Sanjuan Wolf",
+    "shortname": "The Colossal Battleship",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d7/Sanjuan_Wolf_Portrait.png/"
+  },
+  {
+    "name": "Vasco Shot",
+    "shortname": "Heavy Drinker",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f6/Vasco_Shot_Portrait.png/"
+  },
+  {
+    "name": "Doc Q",
+    "shortname": "Death God",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/82/Doc_Q_Portrait.png/"
+  },
+  {
+    "name": "Kuzan",
+    "shortname": "Aokiji",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/be/Kuzan_Portrait.png/"
+  },
+
+  {
+    "name": "Silvers Rayleigh",
+    "shortname": "Dark King",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/09/Silvers_Rayleigh_Pirate_Portrait.png/"
+  },
+  {
+    "name": "Scopper Gaban",
+    "shortname": "Mountain-Eater",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/28/Scopper_Gaban_Pirate_Portrait.png/"
+  },
+  {
+    "name": "Crocus",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d4/Crocus_Pirate_Portrait.png/"
+  },
+  {
+    "name": "Moon Isaac Jr.",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/0e/Moon_Isaac_Jr._Portrait.png/"
+  },
+  {
+    "name": "Donquino",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/ec/Donquino_Portrait.png/"
+  },
+  {
+    "name": "Millet Pine",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/eb/Millet_Pine_Portrait.png/"
+  },
+  {
+    "name": "Rowing",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f5/Rowing_Portrait.png/"
+  },
+  {
+    "name": "Erio",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f9/Erio_Portrait.png/"
+  },
+  {
+    "name": "Spencer",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bd/Spencer_Portrait.png/"
+  },
+  {
+    "name": "Petermoo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c4/Petermoo_Portrait.png/"
+  },
+  {
+    "name": "Jacksonbanner",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/80/Jacksonbanner_Portrait.png/"
+  },
+  {
+    "name": "Blumarine",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/24/Blumarine_Portrait.png/"
+  },
+  {
+    "name": "MAX Marx",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/51/MAX_Marx_Portrait.png/"
+  },
+  {
+    "name": "Seagull Guns Nozdon",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c8/Seagull_Guns_Nozdon_Portrait.png/"
+  },
+  {
+    "name": "Sunbell",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e7/Sunbell_Portrait.png/"
+  },
+  {
+    "name": "Taro",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b4/Taro_Portrait.png/"
+  },
+  {
+    "name": "Doringo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e4/Doringo_Portrait.png/"
+  },
+  {
+    "name": "Ganryu",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c6/Ganryu_%28Roger_Pirates%29_Portrait.png/"
+  },
+  {
+    "name": "CB Gallant",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c2/CB_Gallant_Portrait.png/"
+  },
+  {
+    "name": "Mr. Momora",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2a/Mr._Momora_Portrait.png/"
+  },
+  {
+    "name": "Yui",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Yui_Portrait.png/"
+  },
+  {
+    "name": "Mugren",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cd/Mugren_Portrait.png/"
+  },
+  {
+    "name": "Bankuro",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b5/Bankuro_Portrait.png/"
+  },
+
+  {
+    "name": "Edward Newgate",
+    "shortname": "Whitebeard",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/85/Edward_Newgate_Young_Portrait.png/"
+  },
+  {
+    "name": "Shiki",
+    "shortname": "Golden Lion",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fa/Shiki_Portrait.png/"
+  },
+  {
+    "name": "Kaido",
+    "shortname": "The Beast",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6b/Kaidou_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Linlin",
+    "shortname": "Big Mom",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/52/Charlotte_Linlin_Young_Portrait.png/"
+  },
+  {
+    "name": "Streusen",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/90/Streusen_Young_Portrait.png/"
+  },
+  {
+    "name": "Buckingham Stussy",
+    "shortname": "The Tech Bandit",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/97/Buckingham_Stussy_Young_Portrait.png/"
+  },
+  {
+    "name": "Don Marlon",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/16/Marlon_Portrait.png/"
+  },
+  {
+    "name": "Barbel",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5c/Barbel_Portrait.png/"
+  },
+  {
+    "name": "Ochoku /Wang Zhi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/77/Ochoku_Portrait.png/"
+  },
+  {
+    "name": "Ganzui",
+    "shortname": "The Smuggler",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/73/Ganzui_Portrait.png/"
+  },
+  {
+    "name": "John",
+    "shortname": "Capt. John",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bf/John_Portrait.png/"
+  },
+  {
+    "name": "Gloriosa",
+    "shortname": "Elder Nyon",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e8/Gloriosa_Young_Portrait.png/"
+  },
+  {
+    "name": "Kyo",
+    "shortname": "Silver Axe",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5c/Kyo_Portrait.png/"
+  },
+
+  {
+    "name": "St. Figarland Shamrock",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/76/Figarland_Shamrock_Portrait.png/"
+  },
+  {
+    "name": "St. Manmayer Gunko",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5b/Manmayer_Gunko_Portrait.png/"
+  },
+  {
+    "name": "St. Shepherd Sommers",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2c/Shepherd_Sommers_Portrait.png/"
+  },
+  {
+    "name": "St. Limosiv Killingham",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3b/Rimoshifu_Killingham_Portrait.png/"
+  },
+  {
+    "name": "St. Satchels Maffey",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Satchels_Maffey_Portrait.png/"
+  },
+
+  {
+    "name": "St. Rosward Rosward",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4d/Rosward_Rosward_Portrait.png/"
+  },
+  {
+    "name": "St. Rosward Charlos",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a3/Rosward_Charlos_Portrait.png/"
+  },
+  {
+    "name": "St. Rosward Shalria",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1b/Rosward_Shalria_Portrait.png/"
+  },
+  {
+    "name": "St. Donquixote Mjosgard",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2a/Donquixote_Mjosgard_Portrait.png/"
+  },
+
+  {
+    "name": "Ham Burger",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/47/Ham_Burger_Portrait.png/"
+  },
+  {
+    "name": "Nefertari Cobra",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f2/Nefertari_Cobra_Portrait.png/"
+  },
+  {
+    "name": "Nefertari Vivi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/39/Nefertari_Vivi_Portrait.png/"
+  },
+  {
+    "name": "Neptune",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bc/Neptune_Portrait.png/"
+  },
+  {
+    "name": "Otohime",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d4/Otohime_Portrait.png/"
+  },
+  {
+    "name": "Fukaboshi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e7/Fukaboshi_Portrait.png/"
+  },
+  {
+    "name": "Ryuboshi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6f/Ryuboshi_Portrait.png/"
+  },
+  {
+    "name": "Manboshi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d3/Manboshi_Portrait.png/"
+  },
+  {
+    "name": "Shirahoshi",
+    "shortname": "Mermaid Princess",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5f/Shirahoshi_Portrait.png/"
+  },
+  {
+    "name": "Riku Doldo III",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d0/Riku_Doldo_III_Portrait.png/"
+  },
+  {
+    "name": "Rebecca",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Mansherry",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Dalton",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ad/Dalton_Portrait.png/"
+  },
+  {
+    "name": "Wapol",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Harald",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/42/Harald_Levely_Portrait.png/"
+  },
+  {
+    "name": "Loki",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b7/Loki_Portrait.png/"
+  },
+  {
+    "name": "Estrid",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/0b/Estrid_Portrait.png/"
+  },
+  {
+    "name": "Sterry",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Elizabello II",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cd/Elizabello_II_Portrait.png/"
+  },
+  {
+    "name": "Tea IV",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/44/Tea_IV_Portrait.png/"
+  },
+  {
+    "name": "Ban Dedessinée",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/da/Ban_Dedessin%C3%A9e_Portrait.png/"
+  },
+  {
+    "name": "Ramen",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5b/Ramen_Portrait.png/"
+  },
+  {
+    "name": "Beer VI",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/56/Beer_VI_Portrait.png/"
+  },
+  {
+    "name": "Matryosaka",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fa/Matryo_Princesses_Portrait.png/"
+  },
+  {
+    "name": "Matryosuka",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fa/Matryo_Princesses_Portrait.png/"
+  },
+  {
+    "name": "Matryoseka",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fa/Matryo_Princesses_Portrait.png/"
+  },
+  {
+    "name": "Matryosoka",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fa/Matryo_Princesses_Portrait.png/"
+  },
+  {
+    "name": "Mororon",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/56/Mororon_Portrait.png/"
+  },
+  {
+    "name": "Tacos",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fa/Tacos_Portrait.png/"
+  },
+  {
+    "name": "Lemoncheese",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Jeep",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Seki",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f7/Seki_Portrait.png/"
+  },
+  {
+    "name": "Komane",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b0/Komane_Portrait.png/"
+  },
+  {
+    "name": "Potaufeu",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Samosa",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Moqueca",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Nashi",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Cezar",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Chap",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Iwatobi",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Mari",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Sauce",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Neggy",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Couran",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Furrari",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Stroganoff",
+
+    "imageUrl": ""
+  },
+
+  {
+    "name": "Kouzuki Momonosuke",
+    "shortname": "Shogun of Wano",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/26/Kouzuki_Momonosuke_Portrait.png/"
+  },
+  {
+    "name": "Kouzuki Hiyori",
+    "shortname": "Komurasaki",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6d/Kouzuki_Hiyori_Portrait.png/"
+  },
+
+  {
+    "name": "Joseph",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6f/Joseph_Portrait.png/"
+  },
+  {
+    "name": "Gismonda",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Gismonda_Portrait.png/"
+  },
+  {
+    "name": "Maha",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d7/Maha_Portrait.png/"
+  },
+  {
+    "name": "Guernika",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/51/Guernika_Portrait.png/"
+  },
+  {
+    "name": "Rob Lucci",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f2/Rob_Lucci_Portrait.png/"
+  },
+  {
+    "name": "Kaku",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/56/Kaku_Portrait.png/"
+  },
+  {
+    "name": "Spandam",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ac/Spandam_Portrait.png/"
+  },
+  {
+    "name": "Blueno",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ac/Blueno_Portrait.png/"
+  },
+  {
+    "name": "Kalifa",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/eb/Kalifa_CP0_Portrait.png/"
+  },
+  {
+    "name": "Jabra",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c9/Jabra_Portrait.png/"
+  },
+  {
+    "name": "Kumadori",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Fukurou",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Alpha /CP8",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Nero /CP9",
+
+    "imageUrl": ""
+  },
+
+  {
+    "name": "Borsalino",
+    "shortname": "Kizaru",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/97/Borsalino_Portrait.png/"
+  },
+  {
+    "name": "Issho",
+    "shortname": "Fujitora",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/db/Issho_Portrait.png/"
+  },
+  {
+    "name": "Aramaki",
+    "shortname": "Ryokugyu",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a2/Aramaki_Portrait.png/"
+  },
+
+  {
+    "name": "Tsuru",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/52/Tsuru_Portrait.png/"
+  },
+  {
+    "name": "John Giant",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1e/John_Giant_Portrait.png/"
+  },
+  {
+    "name": "Stainless",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/61/Stainless_Portrait.png/"
+  },
+  {
+    "name": "Comil",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Momonga",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1c/Momonga_Portrait.png/"
+  },
+  {
+    "name": "Onigumo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/17/Onigumo_Portrait.png/"
+  },
+  {
+    "name": "Doberman",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4e/Doberman_Portrait.png/"
+  },
+  {
+    "name": "Strawberry",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5c/Strawberry_Portrait.png/"
+  },
+  {
+    "name": "Yamakaji",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Yamakaji_Portrait.png/"
+  },
+  {
+    "name": "Lacroix",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2d/Lacroix_Portrait.png/"
+  },
+  {
+    "name": "Lonz",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c9/Lonz_Portrait.png/"
+  },
+  {
+    "name": "Dalmatian",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/27/Dalmatian_Portrait.png/"
+  },
+  {
+    "name": "Bastille",
+    "shortname": "Shark Cutter",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/99/Bastille_Portrait.png/"
+  },
+  {
+    "name": "Smoker",
+    "shortname": "White Hunter",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/70/Smoker_Portrait.png/"
+  },
+  {
+    "name": "Maynard",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/06/Maynard_Portrait.png/"
+  },
+  {
+    "name": "Gion",
+    "shortname": "Momousagi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/0d/Gion_Portrait.png/"
+  },
+  {
+    "name": "Tokikake",
+    "shortname": "Chaton",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/10/Tokikake_Portrait.png/"
+  },
+  {
+    "name": "Doll",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3a/Doll_Portrait.png/"
+  },
+  {
+    "name": "Hound",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/37/Hound_Portrait.png/"
+  },
+  {
+    "name": "Guillotine",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/66/Guillotine_Portrait.png/"
+  },
+  {
+    "name": "Red King",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fd/Red_King_Portrait.png/"
+  },
+  {
+    "name": "Tosa",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c7/Tosa_Portrait.png/"
+  },
+  {
+    "name": "Pomsky",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/79/Pomsky_Portrait.png/"
+  },
+  {
+    "name": "Bluegrass",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/de/Bluegrass_Portrait.png/"
+  },
+  {
+    "name": "Urban",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6a/Urban_Portrait.png/"
+  },
+  {
+    "name": "T Bone",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2d/T_Bone_Portrait.png/"
+  },
+  {
+    "name": "Hina",
+    "shortname": "\"Black Cage\" Hina",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f9/Hina_Portrait.png/"
+  },
+  {
+    "name": "Tashigi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/dd/Tashigi_Portrait.png/"
+  },
+  {
+    "name": "Donquixote Rosinante",
+
+    "imageUrl": ""
+  },
+
+  {
+    "name": "Sengoku",
+    "shortname": "The Buddha",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/88/Sengoku_Portrait.png/"
+  },
+  {
+    "name": "Tensei",
+    "shortname": "Kurouma",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/0e/Tensei_Portrait.png/"
+  },
+  {
+    "name": "Bogard",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a4/Bogard_Portrait.png/"
+  },
+  {
+    "name": "Kong",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c9/Kong_Marine_Portrait.png/"
+  },
+  {
+    "name": "Jaguar D. Saul",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f0/Jaguar_D._Saul_Portrait.png/"
+  },
+  {
+    "name": "Zephyr",
+    "shortname": "\"Black Arm\" Zephyr /Z",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/88/Z_Portrait.png/"
+  },
+  {
+    "name": "Ain",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/77/Ain_Portrait.png/"
+  },
+  {
+    "name": "Binz",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2e/Binz_Portrait.png/"
+  },
+  {
+    "name": "Komei",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "All-Hunt Grount",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Shimoi Zappa",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Ant De Bonham",
+
+    "imageUrl": ""
+  },
+  {
+    "name": "Warden Isaac*",
+
+    "imageUrl": ""
+  },
+
+  {
+    "name": "Koby",
+    "shortname": "The Hero",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/95/Koby_Portrait.png/"
+  },
+  {
+    "name": "Prince Grus",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/05/Prince_Grus_Portrait.png/"
+  },
+  {
+    "name": "Kujaku",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d8/Kujaku_Portrait.png/"
+  },
+  {
+    "name": "Hibari",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/88/Hibari_Portrait.png/"
+  },
+  {
+    "name": "Helmeppo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/73/Helmeppo_Portrait.png/"
+  },
+
+  {
+    "name": "Dr. Vegapunk",
+    "shortname": "Stella",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4d/Vegapunk_Portrait.png/"
+  },
+  {
+    "name": "Shaka",
+    "shortname": "Punk-01 /The Good",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c1/Shaka_Portrait.png/"
+  },
+  {
+    "name": "Lilith /Punk-02 (The Evil)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e1/Lilith_Portrait.png/"
+  },
+  {
+    "name": "Edison /Punk-03 (The Thinker)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/af/Edison_Portrait.png/"
+  },
+  {
+    "name": "Pythagoras /Punk-04 (The Wise)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/64/Pythagoras_Portrait.png/"
+  },
+  {
+    "name": "Atlas /Punk-05 (The Violent)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d3/Atlas_Portrait.png/"
+  },
+  {
+    "name": "York /Punk-06 (The Greedy)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a5/York_Portrait.png/"
+  },
+
+  {
+    "name": "S-Snake",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f3/S-Snake_Portrait.png/"
+  },
+  {
+    "name": "S-Hawk",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2d/S-Hawk_Portrait.png/"
+  },
+  {
+    "name": "S-Bear",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/27/S-Bear_Portrait.png/"
+  },
+  {
+    "name": "S-Shark",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/aa/S-Shark_Portrait.png/"
+  },
+  {
+    "name": "S-Flamingo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/0a/Seraphim_Unit_5_Portrait.png/"
+  },
+  {
+    "name": "S-Gecko",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/77/Seraphim_Unit_6_Portrait.png/"
+  },
+  {
+    "name": "S-Croc",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/06/Seraphim_Unit_7_Portrait.png/"
+  },
+  {
+    "name": "Sentomaru",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/82/Sentomaru_Portrait.png/"
+  },
+
+  {
+    "name": "Hannyabal",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1f/Hannyabal_Portrait.png/"
+  },
+  {
+    "name": "Magellan",
+    "shortname": "Diarrhea man",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/69/Magellan_Portrait.png/"
+  },
+  {
+    "name": "Domino",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/54/Domino_Portrait.png/"
+  },
+  {
+    "name": "Saldeath",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fc/Saldeath_Portrait.png/"
+  },
+  {
+    "name": "Sadi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7c/Sadi_Portrait.png/"
+  },
+
+  {
+    "name": "Dorry",
+    "shortname": "Blue Ogre",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/39/Dorry_Portrait.png/"
+  },
+  {
+    "name": "Brogy",
+    "shortname": "Red Ogre",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/90/Brogy_Portrait.png/"
+  },
+  {
+    "name": "Oimo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/47/Oimo_Portrait.png/"
+  },
+  {
+    "name": "Kashii",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1b/Kashii_Portrait.png/"
+  },
+  {
+    "name": "Thormann",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/53/Thormann_Portrait.png/"
+  },
+  {
+    "name": "Hajrudin",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/50/Hajrudin_Portrait.png/"
+  },
+  {
+    "name": "Stansen",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c3/Stansen_Portrait.png/"
+  },
+  {
+    "name": "Road",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/94/Road_Portrait.png/"
+  },
+  {
+    "name": "Goldberg",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/29/Goldberg_Portrait.png/"
+  },
+  {
+    "name": "Gerd",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f1/Gerd_Portrait.png/"
+  },
+
+  {
+    "name": "Benn Beckman",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/85/Benn_Beckman_Portrait.png/"
+  },
+  {
+    "name": "Lucky Roux",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Lucky_Roux_Portrait.png/"
+  },
+  {
+    "name": "Yasopp",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3c/Yasopp_Portrait.png/"
+  },
+  {
+    "name": "Limejuice",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5f/Limejuice_Portrait.png/"
+  },
+  {
+    "name": "Bonk Punch",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6c/Bonk_Punch_Portrait.png/"
+  },
+  {
+    "name": "Monster",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f4/Monster_Portrait.png/"
+  },
+  {
+    "name": "Building Snake",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5d/Building_Snake_Portrait.png/"
+  },
+  {
+    "name": "Hongo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5e/Hongo_Portrait.png/"
+  },
+  {
+    "name": "Gab",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e5/Gab_Portrait.png/"
+  },
+
+  {
+    "name": "Buggy",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6e/Buggy_Portrait.png/"
+  },
+  {
+    "name": "Crocodile",
+    "shortname": "Mr. 0/Desert King",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3c/Crocodile_Portrait.png/"
+  },
+  {
+    "name": "Daz Bones /Mr. 1",
+    "shortname": "Mr. 1",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/72/Daz_Bonez_Portrait.png/"
+  },
+  {
+    "name": "Galdino",
+    "shortname": "Mr. 3",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/75/Galdino_Portrait.png/"
+  },
+  {
+    "name": "Alvida",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/95/Alvida_Portrait.png/"
+  },
+  {
+    "name": "Mohji",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b5/Mohji_Portrait.png/"
+  },
+  {
+    "name": "Richie",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Richie_Portrait.png/"
+  },
+  {
+    "name": "Cabaji",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3f/Cabaji_Portrait.png/"
+  },
+
+  {
+    "name": "Arber",
+    "shortname": "King /The Wildfire",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/70/King_Portrait.png/"
+  },
+  {
+    "name": "Scien",
+    "shortname": "Queen /The Plague",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/aa/Queen_Portrait.png/"
+  },
+  {
+    "name": "Jack",
+    "shortname": "The Drought",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3e/Jack_Portrait.png/"
+  },
+
+  {
+    "name": "Page One",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/9f/Page_One_Portrait.png/"
+  },
+  {
+    "name": "Ulti",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cb/Ulti_Portrait.png/"
+  },
+  {
+    "name": "Who's-Who",
+    "shortname": "Who of the Droplets",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7c/Who%27s-Who_Portrait.png/"
+  },
+  {
+    "name": "Black Maria",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/be/Black_Maria_Portrait.png/"
+  },
+  {
+    "name": "Sasaki",
+    "shortname": "'Overflowing' Sasaki",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c6/Sasaki_Portrait.png/"
+  },
+  {
+    "name": "X Drake",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5c/X_Drake_Portrait.png/"
+  },
+
+  {
+    "name": "Inbi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/45/Inbi_Portrait.png/"
+  },
+  {
+    "name": "Fuga",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1b/Fuga_Portrait.png/"
+  },
+  {
+    "name": "Zanki",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/0f/Zanki_Portrait.png/"
+  },
+  {
+    "name": "Jaki",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1b/Jaki_Portrait.png/"
+  },
+  {
+    "name": "Goki",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/14/Goki_Portrait.png/"
+  },
+  {
+    "name": "Rokki",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/39/Rokki_Portrait.png/"
+  },
+  {
+    "name": "Nangi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e4/Nangi_Portrait.png/"
+  },
+  {
+    "name": "Hatcha",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/07/Hatcha_Portrait.png/"
+  },
+  {
+    "name": "Kunyun",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3b/Kunyun_Portrait.png/"
+  },
+  {
+    "name": "Juki",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/44/Juki_Portrait.png/"
+  },
+
+  {
+    "name": "Usunoro",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f0/Usunoro_Portrait.png/"
+  },
+  {
+    "name": "Saitank",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/25/Saitank_Portrait.png/"
+  },
+  {
+    "name": "Scorpionlady",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fa/Scorpionlady_Portrait.png/"
+  },
+  {
+    "name": "Nokokuwa Police",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c8/Nokokuwa_Police_Portrait.png/"
+  },
+  {
+    "name": "Bisley",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ad/Bisley_Portrait.png/"
+  },
+  {
+    "name": "Caucasusman",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/14/Caucasusman_Portrait.png/"
+  },
+
+  {
+    "name": "Sarahebi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6b/Sarahebi_Portrait.png/"
+  },
+  {
+    "name": "Tenjo-Sagari",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c6/Tenjo-Sagari_Portrait.png/"
+  },
+  {
+    "name": "Nure-Onna",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c5/Nure-Onna_Portrait.png/"
+  },
+  {
+    "name": "Yamanba",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/20/Yamanba_Portrait.png/"
+  },
+  {
+    "name": "Bishonure-Onna",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/55/Bishonure-Onna_Portrait.png/"
+  },
+  {
+    "name": "Wanyudo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/69/Wanyudo_Portrait.png/"
+  },
+
+  {
+    "name": "Tiger (SMILE)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6a/CAT%27S_1_Portrait.png/"
+  },
+  {
+    "name": "Cat (SMILE)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/58/CAT%27S_2_Portrait.png/"
+  },
+  {
+    "name": "Cat Woman-1",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e2/CAT%27S_3_Portrait.png/"
+  },
+  {
+    "name": "Cat Woman-2",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e7/CAT%27S_4_Portrait.png/"
+  },
+  {
+    "name": "Granny Fox",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c8/CAT%27S_5_Portrait.png/"
+  },
+
+  {
+    "name": "Kurozumi Orochi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/de/Kurozumi_Orochi_Portrait.png/"
+  },
+  {
+    "name": "Kurozumi Tama",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c6/Kurozumi_Tama_Portrait.png/"
+  },
+  {
+    "name": "Kurozumi Higurashi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4b/Kurozumi_Higurashi_Portrait.png/"
+  },
+  {
+    "name": "Kurozumi Semimaru",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4b/Kurozumi_Semimaru_Portrait.png/"
+  },
+
+  {
+    "name": "Fukurokuju",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/19/Fukurokuju_Portrait.png/"
+  },
+  {
+    "name": "Daikoku",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/77/Daikoku_Portrait.png/"
+  },
+  {
+    "name": "Fujin",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/9d/Fujin_Portrait.png/"
+  },
+  {
+    "name": "Raijin",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1b/Raijin_Portrait.png/"
+  },
+  {
+    "name": "Hanzo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/ee/Hanzo_Portrait.png/"
+  },
+  {
+    "name": "Chome",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/8e/Chome_Portrait.png/"
+  },
+  {
+    "name": "Jigoku Benten",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e0/Jigoku_Benten_Portrait.png/"
+  },
+  {
+    "name": "Bishamon",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ae/Bishamon_Portrait.png/"
+  },
+  {
+    "name": "Yazaemon",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3b/Yazaemon_Portrait.png/"
+  },
+  {
+    "name": "Kazekage",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/26/Kazekage_Portrait.png/"
+  },
+  {
+    "name": "Sarutobi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fb/Sarutobi_Portrait.png/"
+  },
+
+  {
+    "name": "Hotei",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/58/Hotei_Portrait.png/"
+  },
+  {
+    "name": "Himuro",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c8/Himuro_Portrait.png/"
+  },
+  {
+    "name": "Garudan",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a5/Garudan_Portrait.png/"
+  },
+  {
+    "name": "Gangaru",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/57/Gangaru_Portrait.png/"
+  },
+  {
+    "name": "Hatsume",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4b/Hatsume_Portrait.png/"
+  },
+
+  {
+    "name": "Hyougoro",
+    "shortname": "The Flower",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/91/Hyougoro_Portrait.png/"
+  },
+  {
+    "name": "Tsunagoro",
+    "shortname": "Broken Hat",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e7/Tsunagoro_Portrait.png/"
+  },
+  {
+    "name": "O-Cho",
+    "shortname": "Moonflower",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b2/Cho_Portrait.png/"
+  },
+  {
+    "name": "Omasa",
+    "shortname": "Blood-Writing",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/ba/Omasa_Portrait.png/"
+  },
+  {
+    "name": "Yatappe",
+    "shortname": "Snake-Eyes",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/8b/Yatappe_Portrait.png/"
+  },
+
+  {
+    "name": "Kin'emon",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3d/Kin%27emon_Portrait.png/"
+  },
+  {
+    "name": "Denjiro",
+    "shortname": "Kyoshiro",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a4/Denjiro_Portrait.png/"
+  },
+  {
+    "name": "Kikunojo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4f/Kikunojo_Portrait.png/"
+  },
+  {
+    "name": "Raizo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1e/Raizo_Portrait.png/"
+  },
+  {
+    "name": "Inuarashi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/15/Inuarashi_Portrait.png/"
+  },
+  {
+    "name": "Nekomamushi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f3/Nekomamushi_Portrait.png/"
+  },
+  {
+    "name": "Kawamatsu",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c1/Kawamatsu_Portrait.png/"
+  },
+  {
+    "name": "Ashura Doji",
+    "shortname": "Shutenmaru",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/82/Ashura_Doji_Portrait.png/"
+  },
+  {
+    "name": "Kurozumi Kanjuro",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/77/Kurozumi_Kanjuro_Portrait.png/"
+  },
+  {
+    "name": "Shinobu",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/71/Shinobu_Portrait.png/"
+  },
+  {
+    "name": "Yamato",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/ea/Yamato_Portrait.png/"
+  },
+  {
+    "name": "Shimotsuki Yasuie",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/84/Yasuie_Daimyo_Portrait.png/"
+  },
+  {
+    "name": "Shimotsuki Ushimaru",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ac/Shimotsuki_Ushimaru_Portrait.png/"
+  },
+  {
+    "name": "Fugetsu Omusubi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a4/Fugetsu_Omusubi_Portrait.png/"
+  },
+  {
+    "name": "Uzuki Tempura",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/af/Uzuki_Tempura_Portrait.png/"
+  },
+
+  {
+    "name": "Vinsmoke Judge",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7b/Vinsmoke_Judge_Portrait.png/"
+  },
+  {
+    "name": "Vinsmoke Reiju",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/74/Vinsmoke_Reiju_Portrait.png/"
+  },
+  {
+    "name": "Vinsmoke Ichiji",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/73/Vinsmoke_Ichiji_Portrait.png/"
+  },
+  {
+    "name": "Vinsmoke Niji",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/52/Vinsmoke_Niji_Portrait.png/"
+  },
+  {
+    "name": "Vinsmoke Yonji",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/ec/Vinsmoke_Yonji_Portrait.png/"
+  },
+
+  {
+    "name": "Charlotte Perospero",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/ec/Charlotte_Perospero_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Compote",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/09/Charlotte_Compote_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Katakuri",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/19/Charlotte_Katakuri_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Daifuku",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d7/Charlotte_Daifuku_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Oven",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e1/Charlotte_Oven_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Effilée /(5th F)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f4/Charlotte_Effil%C3%A9e_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Amande",
+    "shortname": "Demon Lady",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e7/Charlotte_Amande_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Opera /Minister of Whipped Cream (5th M)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/cc/Charlotte_Opera_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Cracker /Minister of Biscuits (10th M)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/be/Charlotte_Cracker_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Custard /(6th F)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/85/Charlotte_Custard_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Angle /(7th F)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/27/Charlotte_Angel_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Zuccotto /Minister of Alcohol (11th M)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/9d/Charlotte_Zuccotto_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Brûlée /(8th F)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/75/Charlotte_Br%C3%BBl%C3%A9e_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Nusstorte /Minister of Transport (12th M)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a9/Charlotte_Nusstorte_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Basskarte /(13th M)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/26/Charlotte_Basskarte_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Noisette /Minister of Finance (15th M)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d2/Charlotte_Noisette_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Moscato /Minister of Gelato (16th M)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d9/Charlotte_Moscato_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Mont-d'Or",
+    "shortname": "The Scribe",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/31/Charlotte_Mont-d%27Or_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Smoothie",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/0b/Charlotte_Smoothie_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Citron /Minister of Eggs (15th F)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/82/Charlotte_Citron_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Cinnamon /(16th F)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4d/Charlotte_Cinnamon_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Saint-Marc /Minister of Essence (22nd M)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b6/Charlotte_Saint-Marc_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Basans /(23rd M)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6c/Charlotte_Basans_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Dacquoise /Minister of Jam (24th M)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b4/Charlotte_Dacquoise_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Galette",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/48/Charlotte_Galette_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Snack /Minister of Fries (25th M)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7a/Charlotte_Snack_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Bavarois /(26th M)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/13/Charlotte_Bavarois_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Praline /Minister of Design (21st F)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d8/Charlotte_Praline_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Pudding /Minister of Chocolate (35th F)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/55/Charlotte_Pudding_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Flampe /Minister of Honey (36th F)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/25/Charlotte_Flampe_Portrait.png/"
+  },
+  {
+    "name": "Aladine",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/40/Aladine_Portrait.png/"
+  },
+
+  {
+    "name": "Donquixote Doflamingo",
+    "shortname": "Joker",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b5/Donquixote_Doflamingo_Portrait.png/"
+  },
+  {
+    "name": "Trebol",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a8/Trebol_Portrait.png/"
+  },
+  {
+    "name": "Sugar",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/99/Sugar_Portrait.png/"
+  },
+  {
+    "name": "Giolla",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/50/Giolla_Portrait.png/"
+  },
+  {
+    "name": "Violet",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/54/Viola_Portrait.png/"
+  },
+  {
+    "name": "Diamante",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/30/Diamante_Portrait.png/"
+  },
+  {
+    "name": "Lao G",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b0/Lao_G_Portrait.png/"
+  },
+  {
+    "name": "Señor Pink",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/9e/Senor_Pink_Portrait.png/"
+  },
+  {
+    "name": "Machvise",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5f/Machvise_Portrait.png/"
+  },
+  {
+    "name": "Dellinger",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/ed/Dellinger_Portrait.png/"
+  },
+  {
+    "name": "Pica",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/16/Pica_Portrait.png/"
+  },
+  {
+    "name": "Gladius",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c3/Gladius_Portrait.png/"
+  },
+  {
+    "name": "Buffalo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/37/Buffalo_Portrait.png/"
+  },
+  {
+    "name": "Baby 5",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/62/Baby_5_Portrait.png/"
+  },
+  {
+    "name": "Vergo",
+    "shortname": "Demon Bamboo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1a/Vergo_Portrait.png/"
+  },
+  {
+    "name": "Monet",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/58/Monet_Portrait.png/"
+  },
+  {
+    "name": "Bellamy",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/08/Bellamy_Portrait.png/"
+  },
+
+  {
+    "name": "Hody Jones",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/09/Hody_Jones_Pirate_Portrait.png/"
+  },
+  {
+    "name": "Dosun",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d6/Dosun_Pirate_Portrait.png/"
+  },
+  {
+    "name": "Zeo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/8a/Zeo_Pirate_Portrait.png/"
+  },
+  {
+    "name": "Daruma",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e5/Daruma_Pirate_Portrait.png/"
+  },
+  {
+    "name": "Ikaros Much",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a9/Ikaros_Much_Pirate_Portrait.png/"
+  },
+  {
+    "name": "Hyouzou",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/9f/Hyouzou_Pirate_Portrait.png/"
+  },
+  {
+    "name": "Hammond",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/de/Hammond_Portrait.png/"
+  },
+
+  {
+    "name": "Vander Decken IX",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c8/Vander_Decken_IX_Portrait.png/"
+  },
+  {
+    "name": "Wadatsumi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/06/Wadatsumi_Portrait.png/"
+  },
+
+  {
+    "name": "Marco",
+    "shortname": "The Phoenix",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/14/Marco_Pre_Timeskip_Portrait.png/"
+  },
+  {
+    "name": "Jozu (3rd Division)",
+    "shortname": "Diamond Jozu",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/49/Jozu_Portrait.png/"
+  },
+  {
+    "name": "Kouzuki Oden",
+    "shortname": "Idiot Lord",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/18/Kouzuki_Oden_Pirate_Portrait.png/"
+  },
+  {
+    "name": "Portgas D. Ace (2nd Division)",
+    "shortname": "Fire Fist",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/8f/Portgas_D._Ace_Portrait.png/"
+  },
+  {
+    "name": "Thatch (4th Division)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/48/Thatch_Portrait.png/"
+  },
+  {
+    "name": "Vista (5th Division)",
+    "shortname": "Flower Blades",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/26/Vista_Portrait.png/"
+  },
+  {
+    "name": "Blamenco (6th Division)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/75/Blamenco_Portrait.png/"
+  },
+  {
+    "name": "Rakuyo (7th Division)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/90/Rakuyo_Portrait.png/"
+  },
+  {
+    "name": "Namur (8th Division)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/08/Namur_Portrait.png/"
+  },
+  {
+    "name": "Blenheim (9th Division)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fc/Blenheim_Portrait.png/"
+  },
+  {
+    "name": "Curiel (10th Division)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1b/Curiel_Portrait.png/"
+  },
+  {
+    "name": "Kingdew (11th Division)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b0/Kingdew_Portrait.png/"
+  },
+  {
+    "name": "Haruta (12th Division)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1d/Haruta_Portrait.png/"
+  },
+  {
+    "name": "Atmos (13th Division) [Water Buffalo]",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7f/Atmos_Portrait.png/"
+  },
+  {
+    "name": "Speed Jiru (14th Division)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/88/Speed_Jiru_Portrait.png/"
+  },
+  {
+    "name": "Fossa (15th Division)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7d/Fossa_Portrait.png/"
+  },
+  {
+    "name": "Izou",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fa/Izou_Portrait.png/"
+  },
+
+  {
+    "name": "Squard",
+    "shortname": "Maelstrom Spider",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/af/Squard_Portrait.png/"
+  },
+  {
+    "name": "Masked Deuce",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/03/Masked_Deuce_Portrait.png/"
+  },
+  {
+    "name": "Epoida",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/32/Epoida_Portrait.png/"
+  },
+  {
+    "name": "Whitey Bay",
+    "shortname": "Ice Witch",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/ea/Whitey_Bay_Portrait.png/"
+  },
+  {
+    "name": "Andre",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d8/Andre_Portrait.png/"
+  },
+  {
+    "name": "Islewan",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/96/Islewan_Portrait.png/"
+  },
+  {
+    "name": "Doma",
+    "shortname": "Bohemian Knight",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1a/Doma_Portrait.png/"
+  },
+  {
+    "name": "McGuy",
+    "shortname": "Thunder Lord",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/62/McGuy_Portrait.png/"
+  },
+  {
+    "name": "Decalvan-1",
+    "shortname": "Decalvan Brothers",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/06/Decalvan_Brothers_Portrait.png/"
+  },
+  {
+    "name": "Decalvan-2",
+    "shortname": "Decalvan Brothers",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/06/Decalvan_Brothers_Portrait.png/"
+  },
+  {
+    "name": "Little Oars Jr.",
+    "shortname": "Oars III",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/15/Little_Oars_Jr._Portrait.png/"
+  },
+  {
+    "name": "Elmy",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/71/Elmy_Portrait.png/"
+  },
+  {
+    "name": "Ramba",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/05/Ramba_Portrait.png/"
+  },
+  {
+    "name": "Karma",
+    "shortname": "Squid Head",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/0c/Karma_Portrait.png/"
+  },
+  {
+    "name": "Bizarre",
+    "shortname": "Trap-Jaw",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f0/Bizarre_Portrait.png/"
+  },
+  {
+    "name": "Palms",
+    "shortname": "Pandaman",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/16/Palms_Portrait.png/"
+  },
+  {
+    "name": "Delacuaji",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b9/Delacuaji_Portrait.png/"
+  },
+  {
+    "name": "Blondie",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bb/Blondie_Portrait.png/"
+  },
+
+  {
+    "name": "Carrot",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/14/Carrot_Portrait.png/"
+  },
+
+  {
+    "name": "Shishilian",
+    "shortname": "'Full Power' Shishilian",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/ba/Shishilian_Portrait.png/"
+  },
+  {
+    "name": "Concelot",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e2/Concelot_Portrait.png/"
+  },
+  {
+    "name": "Giovanni",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/34/Giovanni_Portrait.png/"
+  },
+  {
+    "name": "Wanda",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/17/Wanda_Portrait.png/"
+  },
+
+  {
+    "name": "Pedro",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6d/Pedro_Portrait.png/"
+  },
+  {
+    "name": "Roddy",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/3c/Roddy_Portrait.png/"
+  },
+  {
+    "name": "Blackback",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4f/Blackback_Portrait.png/"
+  },
+  {
+    "name": "Keith",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/dc/Keith_Portrait.png/"
+  },
+  {
+    "name": "Milky",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/9b/Milky_Portrait.png/"
+  },
+  {
+    "name": "Hitsugisukan",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/79/Hitsugisukan_Portrait.png/"
+  },
+
+  {
+    "name": "Boa Hancock",
+    "shortname": "Pirate Empress /Snake Princess",
+
+    "imageUrl": "https://i.pinimg.com/1200x/97/c6/75/97c67582c1134bc25a6d879308752e19.jpg"
+  },
+  {
+    "name": "Boa Sandersonia",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/64/Boa_Sandersonia_Portrait.png/"
+  },
+  {
+    "name": "Boa Marigold",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d8/Boa_Marigold_Portrait.png/"
+  },
+  {
+    "name": "Tritoma",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/10/Tritoma_Portrait.png/"
+  },
+  {
+    "name": "Shakuyaku",
+    "shortname": "Treasure of Hachinosu",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/23/Shakuyaku_Pirate_Portrait.png/"
+  },
+
+  {
+    "name": "Eustass Kid",
+    "shortname": "Capt. Kid",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a9/Eustass_Kid_Portrait.png/"
+  },
+  {
+    "name": "Killer",
+    "shortname": "Massacre Soldier",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d6/Killer_Portrait.png/"
+  },
+  {
+    "name": "Heat",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/fc/Heat_Portrait.png/"
+  },
+  {
+    "name": "Wire",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/5a/Wire_Portrait.png/"
+  },
+
+  {
+    "name": "Trafalgar D. Water Law",
+    "shortname": "Surgeon of Death",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/31/Trafalgar_D._Water_Law_Portrait.png/"
+  },
+  {
+    "name": "Bepo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7c/Bepo_Portrait.png/"
+  },
+  {
+    "name": "Penguin",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/de/Penguin_Portrait.png/"
+  },
+  {
+    "name": "Shachi",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/92/Shachi_Portrait.png/"
+  },
+  {
+    "name": "Jean Bart",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b5/Jean_Bart_Portrait.png/"
+  },
+
+  {
+    "name": "Capone Bege",
+    "shortname": "Gang Bege",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2a/Capone_Bege_Portrait.png/"
+  },
+  {
+    "name": "Vito",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7a/Vito_Portrait.png/"
+  },
+  {
+    "name": "Gotti",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e5/Gotti_Portrait.png/"
+  },
+  {
+    "name": "Charlotte Chiffon",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c9/Charlotte_Chiffon_Portrait.png/"
+  },
+
+  {
+    "name": "Jewelry Bonney",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/71/Jewelry_Bonney_Portrait.png/"
+  },
+  {
+    "name": "Gyogyo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/45/Gyogyo_Portrait.png/"
+  },
+  {
+    "name": "Potato",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/17/Potato_Portrait.png/"
+  },
+  {
+    "name": "Totts",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/94/Totts_Portrait.png/"
+  },
+  {
+    "name": "Part",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/28/Part_Portrait.png/"
+  },
+
+  {
+    "name": "Gecko Moria (Kouzuki Moria)",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/ae/Gecko_Moria_Portrait.png/"
+  },
+  {
+    "name": "Hogback",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a8/Hogback_Portrait.png/"
+  },
+  {
+    "name": "Victoria Cindry",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/5/55/Victoria_Cindry_Zombie_Portrait.png/"
+  },
+  {
+    "name": "Absalom",
+    "shortname": "Invisible Man",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/bb/Absalom_Portrait.png/"
+  },
+  {
+    "name": "Perona",
+    "shortname": "Ghost Princess",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/ba/Perona_Portrait.png/"
+  },
+
+  {
+    "name": "Stussy",
+    "shortname": "Queen of Pleasure District",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/30/Stussy_Portrait.png/"
+  },
+  {
+    "name": "Drug Peclo",
+    "shortname": "The Undertaker",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/8/88/Drug_Peclo_Portrait.png/"
+  },
+  {
+    "name": "Morgans",
+    "shortname": "Big News",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/26/Morgans_Portrait.png/"
+  },
+  {
+    "name": "Giberson",
+    "shortname": "The Concealer",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/92/Giberson_Portrait.png/"
+  },
+  {
+    "name": "Umit",
+    "shortname": "Deep-Sea Currents",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/0b/Umit_Portrait.png/"
+  },
+  {
+    "name": "Lu Feld",
+    "shortname": "God of Fortune",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a7/Lu_Feld_Portrait.png/"
+  },
+  {
+    "name": "Mother Carmel",
+    "shortname": "Mountain Witch",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c6/Carmel_Portrait.png/"
+  },
+
+  {
+    "name": "Polo Graham",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/20/Polo_Gram_Portrait.png/"
+  },
+  {
+    "name": "Gem",
+    "shortname": "Mr. 5",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/09/Gem_Portrait.png/"
+  },
+  {
+    "name": "Mikita",
+    "shortname": "Miss Valentine",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b0/Mikita_Portrait.png/"
+  },
+  {
+    "name": "Bon Kurei",
+    "shortname": "Mr. 2",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/2b/Bentham_Portrait.png/"
+  },
+  {
+    "name": "Marianne",
+    "shortname": "Miss Goldenweek",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/65/Marianne_Portrait.png/"
+  },
+  {
+    "name": "Babe",
+    "shortname": "Mr. 4",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d2/Babe_Portrait.png/"
+  },
+  {
+    "name": "Drophy",
+    "shortname": "Miss Merry Christmas",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/da/Drophy_Portrait.png/"
+  },
+  {
+    "name": "Zala",
+    "shortname": "Miss Doublefinger /Poison Spider",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/a8/Zala_Portrait.png/"
+  },
+  {
+    "name": "Fisher Tiger",
+    "shortname": "The Adventurer",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/4c/Fisher_Tiger_Portrait.png/"
+  },
+  {
+    "name": "Ripley",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/a/af/Ripley_Portrait.png/"
+  },
+  {
+    "name": "Arlong",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/02/Arlong_Portrait.png/"
+  },
+  {
+    "name": "Shyarly",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/67/Shyarly_Portrait.png/"
+  },
+  {
+    "name": "Caesar Clown",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b5/Caesar_Clown_Portrait.png/"
+  },
+  {
+    "name": "Shimotsuki Ryuma",
+    "shortname": "The King",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f9/Ryuma_%28Zombie%29_Portrait.png/"
+  },
+  {
+    "name": "Bartholomew Kuma",
+    "shortname": "The Tyrant",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/90/Bartholomew_Kuma_Portrait.png/"
+  },
+  {
+    "name": "Edward Weevil",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/22/Edward_Weevil_Portrait.png/"
+  },
+  {
+    "name": "Hanafuda",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/9/9d/Hanafuda_Portrait.png/"
+  },
+  {
+    "name": "Basil Hawkins",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7b/Basil_Hawkins_Portrait.png/"
+  },
+  {
+    "name": "Scratchmen Apoo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/41/Scratchmen_Apoo_Portrait.png/"
+  },
+  {
+    "name": "Urouge",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c7/Urouge_Portrait.png/"
+  },
+  {
+    "name": "Caribou",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/6/6a/Caribou_Portrait.png/"
+  },
+  {
+    "name": "Coribou",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/7/7e/Coribou_Portrait.png/"
+  },
+  {
+    "name": "Largo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/4/47/Largo_Portrait.png/"
+  },
+  {
+    "name": "Cavendish",
+    "shortname": "The White Horse",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/2/21/Cavendish_Portrait.png/"
+  },
+  {
+    "name": "Bartolomeo",
+    "shortname": "The Cannibal",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/3/35/Bartolomeo_Portrait.png/"
+  },
+  {
+    "name": "Leo",
+    "shortname": "The Warrior",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f5/Leo_Portrait.png/"
+  },
+  {
+    "name": "Ideo",
+    "shortname": "Destruction Cannon",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/d8/Ideo_Portrait.png/"
+  },
+  {
+    "name": "Blue Gilly",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/be/Blue_Gilly_Portrait.png/"
+  },
+  {
+    "name": "Abdullah",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1a/Abdullah_Portrait.png/"
+  },
+  {
+    "name": "Jeet",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/d/dd/Jeet_Portrait.png/"
+  },
+  {
+    "name": "Don Chinjao",
+    "shortname": "The Drill",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/e/e5/Chinjao_Happo_Navy_Portrait.png/"
+  },
+  {
+    "name": "Don Sai",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/b/b0/Sai_Portrait.png/"
+  },
+  {
+    "name": "Boo",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/f/f6/Boo_Portrait.png/"
+  },
+  {
+    "name": "Orlumbus",
+    "shortname": "Massacre Ruler",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/c/c4/Orlumbus_Portrait.png/"
+  },
+  {
+    "name": "Urashima",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/0/03/Urashima_Portrait.png/"
+  },
+  {
+    "name": "Enel",
+    "shortname": "God Enel",
+
+    "imageUrl": "https://static.wikia.nocookie.net/onepiece/images/1/1c/Enel_Portrait.png/"
+  }
+]
